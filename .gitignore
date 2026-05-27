@@ -17,3 +17,7 @@ build/
 # Environment
 .env
 .env.local
+
+# System / Agent Persona
+GEMINI.md
+
